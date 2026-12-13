@@ -9,7 +9,7 @@ description = "Export Metrolist offline downloads from Waydroid without re-encod
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Cooper Shaw" }]
+authors = [{ name = "The Ranga" }]
 dependencies = []
 
 [project.scripts]
